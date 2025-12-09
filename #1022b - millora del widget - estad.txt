@@ -1,0 +1,7 @@
+#1022b -> millora del widget -> estado del connector.
+
+#1055 -> canviar el nom de la APP a Mobile APP
+
+#1056 -> socket_OCPP_status FET
+
+#1053 -> afegir Report Type el de manteniment, al final del uso es el de operator Invoice
